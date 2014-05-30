@@ -7,8 +7,8 @@ At the core of GSP, the files are referenced using aliases. An alias can be cons
 When using an alias to import a file into another file, there are some keywords you can use in your alias  to reference useful information.
 
 - **empty** An alias that starts with a dot implies that the file you are locating is relative to calling file.
-- **#** The hash keyword is a replacement for the current file's name.
-- **$** The dollar keyword is used to reference the parent namespace.
+- **#** The hash keyword is a reference to the parent namespace.
+- **$** The dollar keyword is a reference to the parent's parent namespace.
 - **^** The caret keyword is used to pop up one namespace.
 
 ### Examples
@@ -41,3 +41,23 @@ Import `src/api/GetHandler.gs` into `src/api/Get.gs`.
 **solution**
 
 `import .#Handler`
+
+### $
+
+**scenario**
+
+Import `src/api/Api.gs` into `src/api/Get.gs`.
+
+**solution**
+
+`import .$`
+
+### ^
+
+**scenario**
+
+Import `src/api/Api` into `src/api/helper/Helper.gs`.
+
+**solution**
+
+`import .^.#`

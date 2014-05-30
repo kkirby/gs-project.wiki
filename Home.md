@@ -4,4 +4,4 @@
 
 GsScriptProject (GSP) was created to unify and simplify the deployment of SPAs (Single Page Applications).
 
-GSP empowers you by allowing you to work seamlessly between different assets; be it images, html, third party JavaScript libraries, CSS, or GorillaScript. The idea put behind GSP was to allow access to all resources in a unified manner. No more messing around with paths of files, managing raw assets, creating complex DOM structures; GSP helps in streamlining all of this.
+The aim of GSP is to empower the user by allowing them to work seamlessly between different assets, be they images, html, third party JavaScript libraries, CSS, or GorillaScript in a unified manner; this means no more messing around with the paths of files, managing raw assets, or creating complex DOM structures.

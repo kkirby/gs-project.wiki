@@ -13,24 +13,31 @@ When using an alias to import a file into another file, there are some keywords 
 
 ### Examples
 
+**structure**
+- (d) src
+	(d) api
+		(f) Api.gs
+		(f) Get.gs
+		(f) GetHandler.gs
+		(d) helper
+			(f) Helper.gs
+
 #### Blank
 
-_src/api/Api.gs_
-_src/api/helper/Helper.gs_
+**scenario**
 
-To import the helper file from the Api file, you could write something like so:
+Import `src/helper/Helper.gs` into `src/api/Api.gs`.
+
+**solution*
 
 `import .helper.Helper`
 
 <h3>#</h3>
 
-**structure**
-- (d) src
-	(d) api
-		(f) Api.gs
-	(d) helper
-		(f) Helper.gs
+**scenario**
 
-To import the helper file from the Api file, you could write something like so:
+Import `src/api/GetHandler.gs` into `src/api/Get.gs`.
 
-`import .helper.#`
+**solution**
+
+`import .#Handler`

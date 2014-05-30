@@ -15,12 +15,12 @@ When using an alias to import a file into another file, there are some keywords 
 
 **structure**
 - (d) src
-	(d) api
-		(f) Api.gs
-		(f) Get.gs
-		(f) GetHandler.gs
-		(d) helper
-			(f) Helper.gs
+	- (d) api
+		- (f) Api.gs
+		- (f) Get.gs
+		- (f) GetHandler.gs
+		- (d) helper
+			- (f) Helper.gs
 
 #### Blank
 
@@ -28,7 +28,7 @@ When using an alias to import a file into another file, there are some keywords 
 
 Import `src/helper/Helper.gs` into `src/api/Api.gs`.
 
-**solution*
+**solution**
 
 `import .helper.Helper`
 

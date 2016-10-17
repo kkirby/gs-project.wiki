@@ -26,7 +26,7 @@ When using an alias to import a file into another file, there are some keywords 
 
 **scenario**
 
-Import `src/helper/Helper.gs` into `src/api/Api.gs`.
+Import `src/api/helper/Helper.gs` into `src/api/Api.gs`.
 
 **solution**
 
